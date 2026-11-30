@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-11-30T20:40:40Z",
+  "updated_at": "2026-11-30T20:45:45Z",
   "departures": [
     {
-      "time": "21:40",
-      "minutes": 0
+      "time": "21:47",
+      "minutes": 1
     },
     {
-      "time": "21:43",
-      "minutes": 2
+      "time": "21:53",
+      "minutes": 7
     }
   ]
 }
